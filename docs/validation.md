@@ -1,5 +1,11 @@
 # Validation
 
+## CIE Youth Annual Conference and research interests — 22 November 2026
+
+- Added one bilingual News item covering the user's oral presentation and poster at the 28th CIE Youth Annual Conference, dated November 2026.
+- Added two presentation-selection records to Awards, with the corresponding certificate covers and PDF downloads; 23 records now generate 45 homepage preview cards (10/7/23/5).
+- Reduced current research interests to Agentic AI and Human–AI Interaction in both language variants, About Me, metadata, the website README and the GitHub profile README.
+
 ## Temporarily hide AgentApp — 27 October 2026
 
 - Marked AgentApp as hidden and filtered it from both language variants of Publications and homepage previews.

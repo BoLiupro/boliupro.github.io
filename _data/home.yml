@@ -2,51 +2,38 @@ en:
   title: About Me
   phd_title: PhD Application
   phd_term: Fall 2027
-  phd_copy: I am currently exploring PhD opportunities for Fall 2027. I would be grateful for opportunities
-    to connect with researchers and discuss potential PhD positions or research collaborations.
+  phd_copy: I am currently exploring PhD opportunities for Fall 2027. I would be grateful for opportunities to connect
+    with researchers and discuss potential PhD positions or research collaborations.
   research_title: Research Interests
-  research_intro: My research vision centers on agents that understand physical and spatial environments and collaborate with people, building on human behavior modeling and LLM-based semantic reasoning.
+  research_intro: My research focuses on Agentic AI and Human–AI Interaction, building on human behavior modeling
+    and LLM-based semantic reasoning to develop agents that reason and collaborate with people.
   slides_label: Download self-introduction
   news_title: News & Updates
   interests:
   - title: Agentic AI
     scope: Core focus
     keywords: Agent Reasoning · Memory · Planning · Multi-Agent Systems
-    description: Developing intelligent agents that perceive, reason, and interact in physical and spatial environments.
-  - title: Spatial Understanding
-    scope: Research direction
-    keywords: Multimodal Perception · Structured Representations · Dynamic Environments
-    description: Learning structured representations that help agents understand objects, relations, and changes in their surroundings.
-  - title: Spatial Intelligence
-    scope: Research direction
-    keywords: Spatial Reasoning · World Models · Physical Environments
-    description: Grounding agent reasoning and decision making in geometry, location, and environmental context.
+    description: Developing intelligent agents with reasoning, memory, planning, tool use, and multi-agent collaboration
+      capabilities.
   - title: Human–AI Interaction
     scope: Research direction
     keywords: Human–Agent Collaboration · Context-Aware Interaction · Interactive AI
-    description: Studying how people interact and collaborate with intelligent agents, with attention to human intent, context, and useful feedback.
+    description: Studying how people interact and collaborate with intelligent agents, with attention to human intent,
+      context, and useful feedback.
 zh:
   title: 关于我
   phd_title: 博士申请
   phd_term: 2027 年秋季
   phd_copy: 我正在寻找 2027 年秋季入学的博士机会。期待与老师和研究者交流博士机会与科研合作。
   research_title: 研究兴趣
-  research_intro: 我的研究愿景聚焦能够理解物理与空间环境、并与人类协作的智能体，以人类行为建模和大语言模型语义推理为研究基础。
+  research_intro: 我的研究聚焦智能体人工智能与人机交互，以人类行为建模和大语言模型语义推理为基础，探索能够推理并与人类协作的智能体。
   slides_label: 下载自我介绍
   news_title: 新闻与动态
   interests:
   - title: 智能体人工智能
     scope: 核心方向
     keywords: 智能体推理 · 记忆 · 规划 · 多智能体系统
-    description: 构建能够在物理与空间环境中感知、推理和交互的智能体。
-  - title: 空间理解
-    scope: 研究方向
-    keywords: 多模态感知 · 结构化表征 · 动态环境
-    description: 学习环境中物体、关系与变化的结构化表征，帮助智能体理解周围世界。
-  - title: 空间智能
-    scope: 研究方向
-    keywords: 空间推理 · 世界模型 · 物理环境
-    description: 将智能体的推理与决策建立在几何、位置和环境上下文之上。
+    description: 研究智能体的推理、记忆、规划、工具使用与多智能体协作能力。
   - title: 人机交互
     scope: 研究方向
     keywords: 人类与智能体协作 · 上下文感知交互 · 交互式人工智能

@@ -1,6 +1,42 @@
 - year: '2026'
   items:
   - title:
+      en: Oral Presentation Selection
+      zh: 论文口头报告入选
+    organization:
+      en: 28th Youth Annual Conference of the Chinese Institute of Electronics
+      zh: 第 28 届中国电子学会青年年会
+    note:
+      en: 'Intelligent Prediction of Urban Spatiotemporal Behavior: From Multi-Granularity Graph Diffusion to Large Language Models · November 2026'
+      zh: 城市时空行为智能预测：从多粒度图扩散到大语言模型 · 2026 年 11 月
+    evidence:
+      image: /assets/images/awards/cie-youth-2026-oral.webp
+      pdf: /assets/files/awards/cie-youth-2026-oral.pdf
+      label:
+        en: Oral presentation selection certificate
+        zh: 论文口头报告入选证书
+      alt:
+        en: Certificate issued to Bo Liu for oral presentation selection at the 28th CIE Youth Annual Conference
+        zh: 刘博入选第 28 届中国电子学会青年年会论文口头报告的证书
+  - title:
+      en: Poster Presentation Acceptance
+      zh: 墙报展示录用
+    organization:
+      en: 28th Youth Annual Conference of the Chinese Institute of Electronics
+      zh: 第 28 届中国电子学会青年年会
+    note:
+      en: A Mobility Prediction Method Based on Retrieval-Augmented Generation and Gravity Model · November 2026
+      zh: 基于检索增强生成与引力模型的用户移动行为预测 · 2026 年 11 月
+    evidence:
+      image: /assets/images/awards/cie-youth-2026-poster.webp
+      pdf: /assets/files/awards/cie-youth-2026-poster.pdf
+      label:
+        en: Poster acceptance certificate
+        zh: 墙报录用证书
+      alt:
+        en: Poster acceptance certificate naming Bo Liu and co-authors at the 28th CIE Youth Annual Conference
+        zh: 第 28 届中国电子学会青年年会授予刘博及合作者的墙报录用证书
+  - title:
       en: National Scholarship for Graduate Students
       zh: 硕士研究生国家奖学金
     organization:
