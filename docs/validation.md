@@ -1,5 +1,10 @@
 # Validation
 
+## CV refresh — 27 November 2026
+
+- Replaced the shared CV download with the supplied one-page `CV.pdf`, preserving the URL used by both language variants.
+- The published source asset matches the supplied file by SHA-256.
+
 ## CIE Youth Annual Conference and research interests — 22 November 2026
 
 - Added one bilingual News item covering the user's oral presentation and poster at the 28th CIE Youth Annual Conference, dated November 2026.
